@@ -1,5 +1,7 @@
 ##Compiling tabix with nextflow.
 
+See also: https://groups.google.com/d/topic/nextflow/1OmquuxUxb0/discussion
+
 I've tested the following statements with the old tabix hosted on sourceforge: https://sourceforge.net/projects/samtools/files/tabix/
 
 First I need to make a few edits in the tabix **Makefile** in order to add the path to the tabix basedir. So I've added `${PWD}` (the place where I should have compile tabix) to the include path and the ld path. I also set the target `lib` as **.PHONY**
