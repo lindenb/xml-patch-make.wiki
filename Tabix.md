@@ -147,7 +147,7 @@ Next, we use the XSLT stylesheet `graph2nextflow.xsl` to convert this file to ta
 ```
 
 Here is the tabix.nf :
-```
+```groovy
 #!/usr/bin/env nextflow
 
 
